@@ -2,7 +2,7 @@
 
 Tienda en línea del puesto familiar **El Gran Cocal 3 Hermanos** (La Maná, Cotopaxi, Ecuador): cocos helados, agua de coco, bolos, helados, pan de yuca, chifles, gaseosas y agua embotellada. El cliente arma su pedido, **paga en SOL (Solana)** con su wallet y acumula **sellos de lealtad** (5 sellos = 1 producto gratis).
 
-> **Demo en línea:** _pendiente de agregar el enlace del despliegue (ver sección "Despliegue")_
+> **Demo en línea:** https://gran-cocal-solana-ec.vercel.app/
 
 ---
 
@@ -112,13 +112,6 @@ Tres tablas, descritas en [`supabase/schema.sql`](supabase/schema.sql):
 - `orders`: pedidos pagados (wallet del cliente, ítems en JSON, totales en USD y SOL, firma de la transacción).
 - `loyalty_cards`: sellos por wallet (`stamps`, `total_spent_usd`, `rewards_claimed`).
 
-## Despliegue
-
-Supabase aloja **solo la base de datos**; la página web se publica en **Vercel**, conectada a este repositorio:
-
-1. En https://vercel.com/new importar el repositorio `RonaldoBTC-code/Gran-Cocal-solana-EC`.
-2. Framework: Next.js (se detecta solo). Antes de desplegar, cargar las 4 variables de entorno de la tabla anterior.
-3. Pulsar **Deploy**. Cada `git push` a `main` publica una nueva versión automáticamente.
 
 ## Alcance y limitaciones
 
